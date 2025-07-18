@@ -1,34 +1,43 @@
-[general]
-import = [
-    "~/AppData/Roaming/alacritty/themes/themes/pastel_dark.toml"
-]
-
-
 [window] 
-position.x = 20
-position.y = 20
-
-startup_mode = "Maximized"
+startup_mode = "Fullscreen"
 
 decorations = "Buttonless"
 opacity = 0.92
 blur = true
 
-
 [font]
 normal.family = "CommitMono Nerd Font Mono"
-size = 16.0
+size = 13.0
 
+[colors.primary]
+background = '#000000'
+foreground = '#ffffff'
 
-[colors]
+[colors.cursor]
+text = '#F81CE5'
+cursor = '#ffffff'
+
+# Normal colors
+[colors.normal]
+black   = '#000000'
+red     = '#fe0100'
+green   = '#33ff00'
+yellow  = '#feff00'
+blue    = '#0066ff'
+magenta = '#cc00ff'
+cyan    = '#00ffff'
+white   = '#d0d0d0'
+
+# Bright colors
+[colors.bright]
+black   = '#808080'
+red     = '#fe0100'
+green   = '#33ff00'
+yellow  = '#feff00'
+blue    = '#0066ff'
+magenta = '#cc00ff'
+cyan    = '#00ffff'
+white   = '#FFFFFF'
 
 [terminal]
-shell ={ program = "C:\\Program Files\\PowerShell\\7\\pwsh.exe", args = [] }
-
-[mouse]
-
-[hints]
-
-[keyboard]
-
-[debug]
+shell ={ program = "C:\\Program Files\\PowerShell\\7\\pwsh.exe -nologo", args = [] }
